@@ -1,0 +1,16 @@
+NeedMeYet? 0.38.8
+
+The project code, procedural artwork and bundled bear icon are provided under
+the accompanying MIT license to the extent of the contributors' rights.
+The bear design was developed with AI assistance from a contributor-provided
+reference. No reference photograph, vendor logo, third-party font file or
+third-party runtime is distributed here.
+
+This is an independent project. Codex, OpenAI, Windows and other product names
+identify third-party software. No affiliation, endorsement or trademark
+license is implied. The app uses locally installed fonts, Microsoft .NET
+Framework and Windows system components under their own terms.
+
+The internal AgentGlance namespace and local event folder are legacy
+compatibility identifiers. This project is independent of similarly named
+third-party projects.
